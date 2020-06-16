@@ -6,8 +6,8 @@ Welcome to the ExamTask wiki!
 sources files (not needed for working example)
 
 Solution is containerized with docker
-# how to build container
-https://github.com/igotabs/ExamTask/blob/master/Dockerbuild/Document_tutorial_docker.txt
+# how to build container (my command log)
+https://github.com/igotabs/ExamTask/blob/master/Dockerbuild/command%20log.txt
 
 # Run script on client for docker pull and run:
 
