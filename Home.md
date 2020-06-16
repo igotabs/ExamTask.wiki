@@ -6,12 +6,14 @@ Welcome to the ExamTask wiki!
 sources files (not needed for working example)
 
 Solution is containerized with docker
+# how to build container
+https://github.com/igotabs/ExamTask/blob/master/Dockerbuild/Document_tutorial_docker.txt
 
-Run script on client for docker pull and run:
+# Run script on client for docker pull and run:
 
 https://github.com/igotabs/ExamTask/blob/master/Addtional_Resourceses/script.ps1
 
-TO TEST:
+# TO TEST:
 
 ---http://contiisbuilder/orders run with postman to test controller
 
